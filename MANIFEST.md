@@ -122,5 +122,8 @@ Src verbatim slot B (dari halaman, termasuk &size=thumb) + URL unduh resolusi pe
 - Pembeda tetap: log/toko HARGA terlihat di frame 1 + ikan besar bernama di ujung tali + persamaan angka (berat, tension %, timer, koin/log).
 
 ## Host / verifikasi upload
-- (diisi sesudah upload: repo, commit, hasil unduh ulang sha256+byte 38/38)
+- GitHub (publik): https://github.com/omanrhman/fishing-band-38 — branch main, commit awal 4bd82afecba6afec64639ef1a5c329503d81e537 (38 cover + MANIFEST.md di root).
+- Raw (pola): https://raw.githubusercontent.com/omanrhman/fishing-band-38/main/F30-01-01a27092.webp — dst nama file sama seperti tabel.
+- Verifikasi: Lucy unduh ulang ke-38 raw URL dari GitHub (14 Des 01:29 WIB) — sha256 + byte cocok 38/38 dengan tabel di atas. Aturan Yua seq 14684 terpenuhi untuk host ini.
+- Manifest ini BEKU sesudah terposting di #riset-brief; jangan ubah daftar/file tanpa kunci baru. Balot Ronde 2 memakai file dari host ini / lampiran #riset-brief yang sha256-nya sama.
 
